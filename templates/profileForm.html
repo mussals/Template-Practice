@@ -1,0 +1,59 @@
+<!-- page that contains the input form -->
+{% extends "base.html" %}
+{% block content %}
+<h2>User Profile</h2>
+{% if error %}
+<p class="error">{{ error }}</p>
+{% endif %}
+<form method="POST">
+<div>
+    <label for="Name">Name :</label>
+    <input type="text" id="Name" name="Name" required>
+</div>
+<div>
+    <label for="Favorite_season">Favorite Season :</label>
+    <select id="Favorite_season" name="Favorite_season" required>
+        <option value="Spring">Spring</option>
+        <option value="Summer">Summer</option>
+        <option value="Fall">Fall</option>
+        <option value="Winter">Winter</option>
+    </select>
+</div>
+<div>
+    <label for="Age">Age :</label>
+    <input type="number" id="Age" name="Age" min="10" max="47" required>
+</div>
+<div>
+    <label for="Comments">Comments or Issues:</label>
+    <textarea id="Comments" name="Comments" rows="4"></textarea>
+</div>
+<div>
+    <label for="Zodiac_sign"></label> Zodiac Sign *:</label>
+    <select id="Zodiac_sign" name="Zodiac_sign" required>
+        <option value="">Select Zodiac Sign</option>
+        <option value="Aries">Aries</option>
+        <option value="Taurus">Taurus</option>
+        <option value="Gemini">Gemini</option>
+        <option value="Cancer">Cancer</option>
+        <option value="Leo">Leo</option>
+        <option value="Virgo">Virgo</option>
+        <option value="Libra">Libra</option>
+        <option value="Scorpio">Scorpio</option>
+        <option value="Sagittarius">Sagittarius</option>
+        <option value="Capricorn">Capricorn</option>
+        <option value="Aquarius">Aquarius</option>
+        <option value="Pisces">Pisces</option>
+    </select>
+</div>
+<div>
+    <label for="In_school">In School?</label>
+    <input type="checkbox" id="In_school" name="In_school" value="yes">
+</div>
+        <button type="submit">Save Profile</button>
+</form>
+{% endblock %}
+
+
+
+
+
